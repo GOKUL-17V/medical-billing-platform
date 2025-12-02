@@ -1,0 +1,113 @@
+id,name,brand,form,strength,price_per_strip,tablets_per_strip,gst_percent
+M001,Paracetamol,Generic,Tablet,500 mg,18.00,10,12.0
+M002,Paracetamol,Calpol,Tablet,500 mg,22.50,15,12.0
+M003,Dolo 650,Micro Labs,Tablet,650 mg,32.00,15,12.0
+M004,Calpol 650,GlaxoSmithKline,Tablet,650 mg,31.50,15,12.0
+M005,Combiflam,Sanofi,Tablet,400 mg/325 mg,45.00,10,12.0
+M006,Nimesulide,Nicip,Tablet,100 mg,36.00,10,12.0
+M007,Azithral 500,Abbott,Tablet,500 mg,120.00,3,12.0
+M008,Azithromycin,Generic,Tablet,500 mg,95.00,3,12.0
+M009,Taxim-O 200,Alkem,Tablet,200 mg,210.00,10,12.0
+M010,Crocin Advance,GlaxoSmithKline,Tablet,500 mg,20.00,10,12.0
+M011,Allegra 120,Sanofi,Tablet,120 mg,165.00,10,12.0
+M012,Levocet,Intas,Tablet,5 mg,28.00,10,12.0
+M013,Cetirizine,Generic,Tablet,10 mg,16.00,10,12.0
+M014,Avil 25,SANOFI,Tablet,25 mg,14.00,15,12.0
+M015,Sinarest,Cipla,Tablet,Combination,48.00,10,12.0
+M016,Okacet Cold,Cipla,Tablet,Combination,40.00,10,12.0
+M017,Meftal Spas,Blue Cross,Tablet,Combination,72.00,10,12.0
+M018,Spasmoproxyvon Plus,SUN,Tablet,Combination,90.00,10,12.0
+M019,Shelcal 500,Abbott,Tablet,500 mg,110.00,15,12.0
+M020,Calcium Sandoz,Nestle,Tablet,500 mg,98.00,15,12.0
+M021,Neurobion Forte,Procter & Gamble,Tablet,Combination,42.00,10,12.0
+M022,Becosules,PFIZER,Tablet,Combination,52.00,20,12.0
+M023,Livogen,Procter & Gamble,Tablet,Combination,68.00,15,12.0
+M024,Metformin,Generic,Tablet,500 mg,25.00,10,12.0
+M025,Glycomet 500 USV,USV,Tablet,500 mg,32.00,15,12.0
+M026,Glimepiride,Amaryl,Tablet,2 mg,75.00,10,12.0
+M027,Human Mixtard 30,Novonordisk,Injection,100 IU/ml,165.00,1,12.0
+M028,Thyronorm 50,Abbott,Tablet,50 mcg,125.00,120,12.0
+M029,Thyronorm 100,Abbott,Tablet,100 mcg,220.00,120,12.0
+M030,Telma 40,Glenmark,Tablet,40 mg,90.00,30,12.0
+M031,Telma 80,Glenmark,Tablet,80 mg,150.00,30,12.0
+M032,Losartan,Cozaar,Tablet,50 mg,95.00,15,12.0
+M033,Amlodipine,Generic,Tablet,5 mg,24.00,15,12.0
+M034,Atorvastatin,Generic,Tablet,10 mg,95.00,10,12.0
+M035,Atorva 20,Zydus,Tablet,20 mg,180.00,10,12.0
+M036,Ecosprin 75,USV,Tablet,75 mg,14.00,14,12.0
+M037,Clopidogrel,Clopilet,Tablet,75 mg,180.00,15,12.0
+M038,Pan 40,Alkem,Tablet,40 mg,110.00,15,12.0
+M039,Pan-D,Alkem,Capsule,40 mg/30 mg,170.00,15,12.0
+M040,Ondem 4,Alkem,Tablet,4 mg,52.00,10,12.0
+M041,Domstal,Domperidone,Tablet,10 mg,38.00,10,12.0
+M042,Loperamide,Imodium,Tablet,2 mg,42.00,10,12.0
+M043,ORS Sachet,Electral,Sachet,21.8 g,21.00,1,5.0
+M044,Rantac 150,Janssen,Tablet,150 mg,27.00,30,12.0
+M045,Rabe 20,Dr Reddys,Tablet,20 mg,95.00,10,12.0
+M046,Supradyn,Ranbaxy,Tablet,Combination,60.00,15,12.0
+M047,Limcee Tablet,Abbott,Tablet,500 mg,30.00,15,12.0
+M048,Betadine Gargle,Ashok,Solutions,2%,85.00,1,12.0
+M049,Becosules Syrup,PFIZER,Syrup,100 ml,70.00,1,12.0
+M050,Ascoril LS,Cipla,Syrup,100 ml,110.00,1,12.0
+M051,Ascoril Plus,Cipla,Syrup,100 ml,118.00,1,12.0
+M052,Corex DX,Pfizer,Syrup,100 ml,125.00,1,12.0
+M053,Alex Syrup,GlaxoSmithKline,Syrup,100 ml,115.00,1,12.0
+M054,Monocef 1g,Aristo,Injection,1 g,68.00,1,12.0
+M055,Meropenem 1g,Generic,Injection,1 g,780.00,1,12.0
+M056,Augmentin 625,GSK,Tablet,625 mg,210.00,10,12.0
+M057,Taxim-O 100,Alkem,Syrup,30 ml,90.00,1,12.0
+M058,Sinarest AF Drop,Cipla,Drops,15 ml,70.00,1,12.0
+M059,Paracetamol Drops,Calpol,Drops,15 ml,28.00,1,12.0
+M060,Vitamin D3,Calcimax,Tablet,60000 IU,65.00,4,12.0
+M061,Uprise D3 60K,Alkem,Tablet,60000 IU,68.00,4,12.0
+M062,Feronia XT,Emcure,Tablet,Combination,150.00,10,12.0
+M063,Haem Up Gems,Emcure,Tablet,Combination,140.00,10,12.0
+M064,Evion 400,Merk,Tablet,400 mg,32.00,10,12.0
+M065,Evion 600,Merk,Tablet,600 mg,52.00,10,12.0
+M066,Zincovit Apex,Zydus,Tablet,Combination,95.00,15,12.0
+M067,Limcee Chewable,Abbott,Tablet,500 mg,36.00,15,12.0
+M068,Duphalac,Abbott,Syrup,100 ml,125.00,1,12.0
+M069,Cremaffin Plus,Abbott,Syrup,200 ml,180.00,1,12.0
+M070,Metrogyl 400,J B Chemicals,Tablet,400 mg,50.00,15,12.0
+M071,Tinidazole,Zentel,Tablet,500 mg,28.00,10,12.0
+M072,Allegra M,Sanofi,Tablet,Combination,185.00,10,12.0
+M073,Montair LC,Cipla,Tablet,Combination,190.00,10,12.0
+M074,Levolin Inhaler,Cipla,Inhaler,50 mcg,210.00,1,12.0
+M075,Seroflo 250,Cipla,Inhaler,250 mcg,420.00,1,12.0
+M076,Foracort 200,Cipla,Inhaler,200 mcg,410.00,1,12.0
+M077,Deriphyllin,Cipla,Tablet,Combination,60.00,10,12.0
+M078,Montair FX,Cipla,Tablet,Combination,220.00,10,12.0
+M079,Atarax 25,UCB,Tablet,25 mg,60.00,15,12.0
+M080,Clonotril 0.5,Sun Pharma,Tablet,0.5 mg,90.00,15,12.0
+M081,Etizola 0.5,Intas,Tablet,0.5 mg,85.00,10,12.0
+M082,Sertraline,Zoloft,Tablet,50 mg,120.00,10,12.0
+M083,Olimesar 20,Macleods,Tablet,20 mg,130.00,10,12.0
+M084,Olimesar 40,Macleods,Tablet,40 mg,180.00,10,12.0
+M085,Janumet 50/500,MSD,Tablet,Combination,220.00,7,12.0
+M086,Janumet 50/1000,MSD,Tablet,Combination,240.00,7,12.0
+M087,Jalra 50,Novartis,Tablet,50 mg,195.00,15,12.0
+M088,Glucophage XR 500,Merk,Tablet,500 mg,115.00,10,12.0
+M089,Amoxyclav 625,Abbott,Tablet,625 mg,230.00,10,12.0
+M090,Clavam 625,Alkem,Tablet,625 mg,220.00,10,12.0
+M091,Atorlip 10,Cipla,Tablet,10 mg,120.00,10,12.0
+M092,Atorlip 20,Cipla,Tablet,20 mg,190.00,10,12.0
+M093,Rozat 10,Ajanta,Tablet,10 mg,105.00,10,12.0
+M094,Ecosprin AV 75/20,USV,Tablet,Combination,160.00,15,12.0
+M095,Ecosprin AV 75/10,USV,Tablet,Combination,150.00,15,12.0
+M096,Telvas 40,Intas,Tablet,40 mg,80.00,15,12.0
+M097,Telvas 80,Intas,Tablet,80 mg,135.00,15,12.0
+M098,Lantus Insulin,Sanofi,Injection,100 IU/ml,780.00,1,12.0
+M099,Tresiba FlexTouch,Novo Nordisk,Injection,100 IU/ml,850.00,1,12.0
+M100,Novomix 30,Novo Nordisk,Injection,100 IU/ml,765.00,1,12.0
+M101,Betnesol,Nicholas,Tablet,0.5 mg,15.00,20,12.0
+M102,Predmet 8,Lupin,Tablet,8 mg,80.00,10,12.0
+M103,Met XL 25,USV,Tablet,25 mg,65.00,10,12.0
+M104,Met XL 50,USV,Tablet,50 mg,95.00,10,12.0
+M105,Herpex 200,Micro Labs,Tablet,200 mg,160.00,10,12.0
+M106,Herpex 400,Micro Labs,Tablet,400 mg,260.00,10,12.0
+M107,T-Bact Ointment,GSK,Ointment,5 g,80.00,1,12.0
+M108,Betnovate-N,GSK,Ointment,20 g,95.00,1,12.0
+M109,Caladryl Lotion, Piramal,Lotion,100 ml,110.00,1,12.0
+M110,Moov Pain Relief,Reckitt,Ointment,50 g,135.00,1,12.0
+
+

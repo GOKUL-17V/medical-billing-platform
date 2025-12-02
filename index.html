@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gokul Medical Billing - Neon Dark</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+</head>
+<body>
+    <div class="app-root">
+        <header class="app-header">
+            <h1 class="app-title">Gokul Medical Billing</h1>
+        </header>
+
+        <main class="app-main">
+            <section class="search-section">
+                <div class="search-container">
+                    <input
+                        id="searchInput"
+                        type="text"
+                        class="search-input"
+                        placeholder="Search medicines..."
+                        autocomplete="off"
+                    />
+                    <div id="searchResults" class="search-results"></div>
+                </div>
+            </section>
+
+            <section class="billing-section">
+                <div class="billing-card">
+                    <h2 class="billing-title">Current Bill</h2>
+                    <div id="billItems" class="bill-items">
+                        <p class="bill-empty">No items added yet. Search and click a medicine to add.</p>
+                    </div>
+
+                    <div class="bill-summary">
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span id="subtotalValue">₹0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Total GST</span>
+                            <span id="taxValue">₹0.00</span>
+                        </div>
+                        <div class="summary-row grand-total">
+                            <span>Grand Total</span>
+                            <span id="grandTotalValue">₹0.00</span>
+                        </div>
+                    </div>
+
+                    <div class="bill-actions">
+                        <button id="generateBillBtn" class="btn primary">Generate Bill</button>
+                        <button id="printBillBtn" class="btn secondary">Print / Download</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
+
+

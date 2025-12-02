@@ -1,0 +1,418 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+    background: radial-gradient(circle at top, #1a1a2e 0, #000 35%) fixed,
+        radial-gradient(circle at bottom, #16213e 0, #000 35%) fixed;
+    color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+}
+
+.app-root {
+    width: 100%;
+    max-width: 1200px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.app-header {
+    text-align: center;
+    padding: 16px 0 8px;
+}
+
+.app-title {
+    font-size: 2.4rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #e0f7ff;
+    text-shadow: 0 0 12px rgba(0, 255, 255, 0.7);
+}
+
+.app-subtitle {
+    margin-top: 6px;
+    font-size: 0.95rem;
+    color: #a0b0ff;
+}
+
+.app-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 24px;
+}
+
+.search-section {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.search-container {
+    width: 100%;
+    max-width: 520px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(0, 255, 255, 0.25);
+    background: rgba(5, 5, 15, 0.85);
+    color: #f5f5f5;
+    font-size: 1rem;
+    outline: none;
+    box-shadow: 0 0 0 rgba(0, 255, 255, 0.0);
+    transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.15s ease;
+}
+
+.search-input::placeholder {
+    color: #6c7a99;
+}
+
+.search-input:focus {
+    border-color: rgba(0, 255, 255, 0.7);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.35);
+    transform: translateY(-1px);
+}
+
+.search-results {
+    margin-top: 10px;
+    background: rgba(10, 10, 25, 0.96);
+    border-radius: 16px;
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+    max-height: 340px;
+    overflow-y: auto;
+    padding: 6px 0;
+    backdrop-filter: blur(10px);
+}
+
+.search-result-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.12s ease;
+}
+
+.search-result-item:hover {
+    background: linear-gradient(
+        90deg,
+        rgba(0, 255, 255, 0.12),
+        rgba(172, 123, 255, 0.12)
+    );
+    transform: translateY(-1px);
+}
+
+.search-result-main {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.search-result-name {
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.search-result-meta {
+    font-size: 0.8rem;
+    color: #9ca3c7;
+}
+
+.search-result-price {
+    font-weight: 600;
+    color: #5df2ff;
+    font-size: 0.92rem;
+}
+
+.search-empty {
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    color: #8892b0;
+}
+
+.billing-section {
+    display: flex;
+    align-items: stretch;
+}
+
+.billing-card {
+    width: 100%;
+    background: radial-gradient(circle at top left, #151533, #050511);
+    border-radius: 20px;
+    border: 1px solid rgba(93, 242, 255, 0.4);
+    box-shadow:
+        0 0 25px rgba(0, 0, 0, 0.9),
+        0 0 18px rgba(93, 242, 255, 0.2);
+    padding: 18px 18px 14px;
+    display: flex;
+    flex-direction: column;
+}
+
+.billing-title {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #e0f7ff;
+    margin-bottom: 8px;
+}
+
+.bill-items {
+    flex: 1;
+    min-height: 140px;
+    max-height: 260px;
+    overflow-y: auto;
+    padding-right: 6px;
+    margin-bottom: 10px;
+}
+
+.bill-items::-webkit-scrollbar,
+.search-results::-webkit-scrollbar {
+    width: 8px;
+}
+
+.bill-items::-webkit-scrollbar-thumb,
+.search-results::-webkit-scrollbar-thumb {
+    background: rgba(93, 242, 255, 0.7);
+    border-radius: 999px;
+}
+
+.bill-empty {
+    font-size: 0.9rem;
+    color: #8ea3c8;
+    padding: 8px 4px;
+}
+
+.bill-item-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.2fr) auto;
+    gap: 10px;
+    align-items: center;
+    padding: 8px 6px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    animation: fadeInUp 0.24s ease-out;
+}
+
+.bill-item-main {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.bill-item-name {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.bill-item-meta {
+    font-size: 0.75rem;
+    color: #9aa4cf;
+}
+
+.bill-item-qty {
+    display: flex;
+    gap: 6px;
+}
+
+.qty-field {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+}
+
+.qty-label {
+    font-size: 0.7rem;
+    color: #9aa4cf;
+}
+
+.qty-input {
+    width: 100%;
+    padding: 5px 6px;
+    border-radius: 8px;
+    border: 1px solid rgba(148, 163, 255, 0.5);
+    background: rgba(15, 20, 40, 0.9);
+    color: #f5f5f5;
+    font-size: 0.8rem;
+    outline: none;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.qty-input:focus {
+    border-color: rgba(93, 242, 255, 0.9);
+    box-shadow: 0 0 10px rgba(93, 242, 255, 0.4);
+}
+
+.bill-item-total {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+}
+
+.bill-item-total-amount {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #5df2ff;
+}
+
+.bill-item-remove {
+    background: transparent;
+    border: none;
+    color: #f87171;
+    cursor: pointer;
+    font-size: 0.9rem;
+    padding: 2px 4px;
+    transition: color 0.18s ease, transform 0.12s ease;
+}
+
+.bill-item-remove:hover {
+    color: #fecaca;
+    transform: scale(1.1);
+}
+
+.bill-summary {
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    padding-top: 8px;
+    margin-top: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+.summary-row span:last-child {
+    font-weight: 500;
+}
+
+.grand-total span:last-child {
+    font-size: 1.05rem;
+    color: #5df2ff;
+    text-shadow: 0 0 12px rgba(93, 242, 255, 0.7);
+}
+
+.bill-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn {
+    flex: 1;
+    padding: 8px 10px;
+    border-radius: 999px;
+    border: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.12s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+.btn.primary {
+    background: linear-gradient(135deg, #5df2ff, #a855f7);
+    color: #020617;
+    box-shadow:
+        0 0 12px rgba(93, 242, 255, 0.7),
+        0 0 18px rgba(168, 85, 247, 0.45);
+}
+
+.btn.primary:hover {
+    transform: translateY(-1px);
+    box-shadow:
+        0 0 18px rgba(93, 242, 255, 0.9),
+        0 0 24px rgba(168, 85, 247, 0.55);
+}
+
+.btn.secondary {
+    background: rgba(15, 23, 42, 0.9);
+    color: #e5e7eb;
+    border: 1px solid rgba(148, 163, 255, 0.5);
+}
+
+.btn.secondary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 0 12px rgba(148, 163, 255, 0.7);
+}
+
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    min-width: 220px;
+    max-width: 320px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.96);
+    color: #e5e7eb;
+    font-size: 0.85rem;
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.8);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    border: 1px solid rgba(93, 242, 255, 0.6);
+    z-index: 999;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.toast-error {
+    border-color: rgba(248, 113, 113, 0.8);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 900px) {
+    .app-main {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .app-root {
+        padding: 12px;
+    }
+
+    .billing-card {
+        padding: 14px;
+    }
+
+    .app-title {
+        font-size: 1.7rem;
+    }
+}
+
+
